@@ -11,7 +11,7 @@ fn main() {
         if x == 'q' as u8 { //if byte is q
             disable_raw_mode().unwrap(); //disable raw mode
             break; //exit program
-         }
+        }
 
         print!("{}", x as char); //print the byte as a character, no newlines
     }
